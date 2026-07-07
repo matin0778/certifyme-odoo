@@ -15,6 +15,7 @@ Configuration lives under Settings > CertifyMe.
     "author": "CertifyMe",
     "website": "https://www.certifyme.online/",
     "license": "LGPL-3",
+    "images": ["static/description/banner.png"],
     "depends": ["website_slides", "base_setup"],
     "data": [
         "security/ir.model.access.csv",
