@@ -1,0 +1,13 @@
+<odoo>
+    <record id="slide_channel_partner_view_tree_certifyme" model="ir.ui.view">
+        <field name="name">slide.channel.partner.list.certifyme</field>
+        <field name="model">slide.channel.partner</field>
+        <field name="inherit_id" ref="website_slides.slide_channel_partner_view_tree"/>
+        <field name="arch" type="xml">
+            <button name="action_archive" position="before">
+                <button name="action_certifyme_manual_issue" title="Issue CertifyMe Certificate"
+                        icon="fa-certificate" type="object"/>
+            </button>
+        </field>
+    </record>
+</odoo>
